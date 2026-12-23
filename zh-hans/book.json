@@ -1,3 +1,8 @@
 {
-    "language": "zh-hans"
+    "language": "zh-hans",
+    "pluginsConfig": {
+        "logo": {
+            "url": "https://test16.lanyingim.cn/"
+        }
+    }
 }
